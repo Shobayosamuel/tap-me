@@ -1,2 +1,3 @@
-.env
 /tmp
+config.bat
+node_modules
